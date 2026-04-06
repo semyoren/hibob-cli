@@ -1,0 +1,23 @@
+# Binary
+hibob
+
+# Generated API files (reproducible via make generate)
+api/openapi.json
+api/openapi.yaml
+api/agent-schema.json
+internal/api/*.gen.go
+internal/commands/*.gen.go
+
+# Downloaded API reference docs (reproducible via make sync_hibob_api_reference)
+AIDOC/HIBOB/API_REFERENCE/*.md
+
+# Go
+vendor/
+
+# OS
+.DS_Store
+*.swp
+*~
+
+# Config (contains credentials)
+configs/calendars.json
