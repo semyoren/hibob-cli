@@ -21,3 +21,9 @@ vendor/
 
 # Config (contains credentials)
 configs/calendars.json
+
+# build artefacts
+hibob-cli
+hibob-cli.exe
+*.zip
+main
